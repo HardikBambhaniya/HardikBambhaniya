@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Hardik</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<h3 align="center">A passionate fullstack javascript developer from India</h3>
 
 # 💫 About Me:
 🔭 I’m currently building **Clip Captionly** — an AI-powered SaaS for automatic video transcription, subtitle generation, and AI-enhanced content creation.<br><br>🤝 I’m looking to collaborate on **real-world full-stack applications**, AI-powered SaaS products, and open-source projects.<br><br>💡 I’m looking for guidance on **building scalable AI SaaS platforms**, multi-agent systems, LLM orchestration, and production AI workflows.<br><br>🌱 I’m currently learning **Agentic AI, Large Language Models (LLMs), AI Agents, RAG, MCP, and modern AI application architecture**.<br><br>💬 Ask me about **React, Node.js, Express.js, MongoDB, REST APIs, Full-Stack Development, AI Integration, LLMs, and Agentic AI**.<br><br>⚡ Fun fact: **I've been creating bugs since 2023—fortunately, I also enjoy fixing them.**
